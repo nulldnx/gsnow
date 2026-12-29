@@ -2,6 +2,8 @@
 
 Cabaña nevada con aurora boreal ASCII en **C puro** con **TrueColor (24-bit)** y paleta **Gruvbox Material** (`#282828`), sin dependencias externas ni flags.
 
+![gsnow](assets/preview.png)
+
 ## Qué incluye
 
 - Aurora boreal ondulante en `aqua`, `blue` y `purple` sobre estrellas de colores.
